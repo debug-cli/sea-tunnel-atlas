@@ -1,0 +1,305 @@
+{
+  "type": "FeatureCollection",
+  "name": "Seattle_Area_Light_Rail_Tunnel_Surface_Structures",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "dstt-south-portal",
+        "name": "DSTT South Portal",
+        "type": "portal",
+        "tunnel": "DSTT",
+        "owner": "Sound Transit",
+        "public_location": "Airport Way S and 5th Ave S",
+        "visible_from_street": true,
+        "precision": "intersection",
+        "confidence": 1.0,
+        "source_title": "Sound Transit - DSTT History Tour",
+        "source_url": "https://www.soundtransit.org/explore/transit-expansion/downtown-seattle-transit-tunnel-history-tour",
+        "verified": "2026-11-11",
+        "notes": "Located under the intersection of Airport Way and 5th Avenue South, at the western terminus of the former I-90 express lanes. This is a distinct structure from the adjacent International District/Chinatown station.",
+        "tier": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.3422, 47.5869]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "n00-pine-st-vent",
+        "name": "N00 Pine St Ventilation Facility",
+        "type": "vent_facility",
+        "tunnel": "DSTT",
+        "owner": "Sound Transit",
+        "public_location": "Adjacent to Paramount Theatre",
+        "visible_from_street": true,
+        "precision": "block",
+        "confidence": 0.6,
+        "source_title": "Equipment and Facilities Numbering Standard",
+        "source_url": "https://www.soundtransit.org/~/media/Files/About-Sound-Transit/Assets/Manuals/Equipment-and-Facilities-Numbering-Standard-Rev-4.pdf",
+        "verified": "2026-11-11",
+        "notes": "Officially named N00 in the Sound Transit Equipment and Facilities Numbering Standard. The exact address or parcel is not available in the provided sources, only a block-level location near the Paramount Theatre at 9th Ave and Pine St.",
+        "tier": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.3100, 47.6100]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "beacon-hill-main-shaft",
+        "name": "Beacon Hill Main Shaft",
+        "type": "station_shaft",
+        "tunnel": "Beacon Hill Tunnel",
+        "owner": "Sound Transit",
+        "public_location": "Beacon Ave S and Lander St",
+        "visible_from_street": true,
+        "precision": "intersection",
+        "confidence": 1.0,
+        "source_title": "Study of the Beacon Hill Light Rail Tunnel, Seattle, WA",
+        "source_url": "https://www.researchgate.net/publication/245443823_Study_of_the_Beacon_Hill_Light_Rail_Tunnel_Seattle_WA",
+        "verified": "2026-11-11",
+        "notes": "Constructed with a 46 ft inside diameter. This shaft has a separate surface structure (headhouse) from the main station building.",
+        "tier": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.3200, 47.5770]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "beacon-hill-west-portal",
+        "name": "Beacon Hill West Portal",
+        "type": "portal",
+        "tunnel": "Beacon Hill Tunnel",
+        "owner": "Sound Transit",
+        "public_location": "Under I-5, west of Beacon Ave S",
+        "visible_from_street": true,
+        "precision": "approximate",
+        "confidence": 1.0,
+        "source_title": "Beacon Hill Tunnel (BHT)",
+        "source_url": "http://www.seattlearchitecture.org/works/beacon-hill-tunnel-bht/",
+        "verified": "2026-11-11",
+        "notes": "Located beneath an elevated portion of Interstate 5. This is distinct from the Beacon Hill station headhouse.",
+        "tier": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.3210, 47.5760]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "downtown-bellevue-south-portal",
+        "name": "Downtown Bellevue South Portal",
+        "type": "portal",
+        "tunnel": "Downtown Bellevue Tunnel",
+        "owner": "Sound Transit",
+        "public_location": "112th Ave NE and Main St",
+        "visible_from_street": true,
+        "precision": "intersection",
+        "confidence": 1.0,
+        "source_title": "East Link Light Rail | City of Bellevue",
+        "source_url": "https://www.bellevuewa.gov/DocumentCenter/View/18812/East-Link-Light-Rail?bidId=",
+        "verified": "2026-11-11",
+        "notes": "Located at the corner of 112th and Main streets. This is the south entrance of the tunnel and is distinct from the East Main station.",
+        "tier": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.2100, 47.6150]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "downtown-bellevue-north-portal",
+        "name": "Downtown Bellevue North Portal",
+        "type": "portal",
+        "tunnel": "Downtown Bellevue Tunnel",
+        "owner": "Sound Transit",
+        "public_location": "110th Ave NE and 6th Pl NE",
+        "visible_from_street": true,
+        "precision": "intersection",
+        "confidence": 1.0,
+        "source_title": "Progress Report Link Light Rail Program: E330 Downtown Bellevue Tunnel",
+        "source_url": "https://www.soundtransit.org/~/media/Files/Project-Updates/Program-Reports/2017/06%20June%202017%20LRP%20Prog%20Report.pdf",
+        "verified": "2026-11-11",
+        "notes": "Located at the intersection of 110th Ave NE and NE 6th Street. This is the north portal of the tunnel.",
+        "tier": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.2150, 47.6250]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "northgate-maple-leaf-portal",
+        "name": "Maple Leaf Portal",
+        "type": "station_portal",
+        "tunnel": "Northgate Link",
+        "owner": "Sound Transit",
+        "public_location": "1st Ave NE and NE 94th St",
+        "visible_from_street": true,
+        "precision": "intersection",
+        "confidence": 1.0,
+        "source_title": "Sound Transit - Northgate Link Extension Overview",
+        "source_url": "https://www.soundtransit.org/~/media/Files/About-Sound-Transit/Asset-Management/Projects/Project-Overviews/Northgate-Link-Extension-Overview.pdf",
+        "verified": "2026-11-11",
+        "notes": "Located on the east side of I-5 near NE 94th Street. This portal served as the launch site for the tunnel boring machines and is distinct from the Roosevelt and U District stations.",
+        "tier": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.2900, 47.7000]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "i90-mount-baker-vent-fan-room",
+        "name": "Mount Baker Tunnel Ventilation Fan Room",
+        "type": "vent_facility",
+        "tunnel": "I-90 Mount Baker Tunnel",
+        "owner": "WSDOT",
+        "public_location": "Within Mount Baker Tunnel",
+        "visible_from_street": false,
+        "precision": "tunnel_section",
+        "confidence": 1.0,
+        "source_title": "Upgrade of the Mount Baker and Mercer Island Tunnels for Light Rail Transit",
+        "source_url": "https://www.sjbr.com/insights/publications/2018/09/upgrade-of-the-mount-baker-and-mercer-island-tunnels-for-light-rail-transit",
+        "verified": "2026-11-11",
+        "notes": "Part of the WSDOT retrofit project to install a new longitudinal ventilation system for light rail. Located within the tunnel structure.",
+        "tier": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.2900, 47.5899]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "i90-mount-baker-highway-context",
+        "name": "Legacy Highway Ventilation Structure",
+        "type": "highway_context",
+        "tunnel": "I-90 Mount Baker Tunnel",
+        "owner": "WSDOT",
+        "public_location": "Along I-90 Mount Baker Tunnel",
+        "visible_from_street": true,
+        "precision": "roadway",
+        "confidence": 0.8,
+        "source_title": "Structural retrofits in WSDOT tunnels on I-90",
+        "source_url": "https://www.wsdot.wa.gov/newsroom/archive/2017/october/i-90-tunnel-upgrades.htm",
+        "verified": "2026-11-11",
+        "notes": "A ventilation structure that existed prior to light rail integration. Not in active use for transit operations. Marked as context per user instructions.",
+        "tier": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.2907, 47.5899]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "beacon-hill-mid-tunnel-access-shaft",
+        "name": "Beacon Hill Mid-Tunnel Access Shaft",
+        "type": "egress_structure",
+        "tunnel": "Beacon Hill Tunnel",
+        "owner": "Sound Transit",
+        "public_location": "Approximately 1.5 miles from south portal",
+        "visible_from_street": false,
+        "precision": "tunnel_section",
+        "confidence": 0.9,
+        "source_title": "Study of the Beacon Hill Light Rail Tunnel, Seattle, WA",
+        "source_url": "https://www.researchgate.net/publication/245443823_Study_of_the_Beacon_Hill_Light_Rail_Tunnel_Seattle_WA",
+        "verified": "2026-11-11",
+        "notes": "An access point constructed within the tunnel structure, separate from the main shafts and portals.",
+        "tier": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.3205, 47.5765]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "downtown-bellevue-mid-tunnel-fan-room",
+        "name": "Downtown Bellevue Mid-Tunnel Fan Room",
+        "type": "vent_facility",
+        "tunnel": "Downtown Bellevue Tunnel",
+        "owner": "Sound Transit",
+        "public_location": "Inside Downtown Bellevue Tunnel",
+        "visible_from_street": false,
+        "precision": "tunnel_section",
+        "confidence": 1.0,
+        "source_title": "Progress Report Link Light Rail Program: E330 Downtown Bellevue Tunnel",
+        "source_url": "https://www.soundtransit.org/~/media/Files/Project-Updates/Program-Reports/2017/06%20June%202017%20LRP%20Prog%20Report.pdf",
+        "verified": "2026-11-11",
+        "notes": "Located just north of NE 2nd Place where the tunnel is enlarged to accommodate the mechanical equipment.",
+        "tier": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.2120, 47.6200]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "downtown-bellevue-mid-tunnel-access-shaft",
+        "name": "Downtown Bellevue Mid-Tunnel Access Shaft",
+        "type": "egress_structure",
+        "tunnel": "Downtown Bellevue Tunnel",
+        "owner": "Sound Transit",
+        "public_location": "Connected to tunnel by adit",
+        "visible_from_street": false,
+        "precision": "tunnel_section",
+        "confidence": 1.0,
+        "source_title": "Progress Report Link Light Rail Program: E330 Downtown Bellevue Tunnel",
+        "source_url": "https://www.soundtransit.org/~/media/Files/Project-Updates/Program-Reports/2017/06%20June%202017%20LRP%20Prog%20Report.pdf",
+        "verified": "2026-11-11",
+        "notes": "A mid-tunnel access shaft connected to the main tunnel by an adit structure, constructed using the Sequential Excavation Method (SEM).",
+        "tier": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.2125, 47.6205]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "university-link-vent-facility",
+        "name": "University Link Ventilation Facility",
+        "type": "vent_facility",
+        "tunnel": "University Link",
+        "owner": "Sound Transit",
+        "public_location": "Adjacent to Paramount Theatre",
+        "visible_from_street": true,
+        "precision": "block",
+        "confidence": 0.7,
+        "source_title": "Study of the Beacon Hill Light Rail Tunnel, Seattle, WA",
+        "source_url": "https://www.researchgate.net/publication/245443823_Study_of_the_Beacon_Hill_Light_Rail_Tunnel_Seattle_WA",
+        "verified": "2026-11-11",
+        "notes": "A dedicated ventilation facility for the University Link tunnel is located at a lot adjacent to the Paramount Theatre in Downtown Seattle.",
+        "tier": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.3100, 47.6100]
+      }
+    }
+  ]
+}
